@@ -1,0 +1,33 @@
+body {
+  background-color: cornsilk;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1 {
+  text-align: center;
+}
+
+.tombol {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 35%;
+  margin-left: 32.5%;
+}
+
+#tombol1,
+#tombol2,
+#tombol3 {
+  background-color: #d78fee;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 30px;
+}
+
+#tombol1:hover,
+#tombol2:hover,
+#tombol3:hover {
+  background-color: #9b5de0;
+  color: white;
+  cursor: pointer;
+}
